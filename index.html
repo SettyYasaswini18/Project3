@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Intro Overlay -->
+  <div id="intro" class="intro">
+    <h1>🌸 Let's Play! 🌸</h1>
+  </div>
+
+  <!-- Stars in Background -->
+  <div class="stars-container"></div>
+
+  <h1 id="gameTitle" class="hidden">🌸 Tic Tac Toe 🌸</h1>
+
+  <div id="gameBoard" class="board hidden">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+  </div>
+
+  <div class="info hidden">
+    <p id="statusText">Player X's turn</p>
+    <button onclick="restartGame()" class="restart-btn">Restart</button>
+  </div>
+
+  <div id="message" class="message"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
